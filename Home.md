@@ -226,5 +226,4 @@ Duration: 15 mins
 
 
 # BILL OF MATERIAL
-![](https://ibb.co/FL2Xz4jv)![](https://imagekit.io/tools/asset-public-link?detail=%7B%22name%22%3A%22Screenshot%202025-05-08%20103548.png%22%2C%22type%22%3A%22image%2Fpng%22%2C%22signedurl_expire%22%3A%222028-05-07T05%3A09%3A06.786Z%22%2C%22signedUrl%22%3A%22https%3A%2F%2Fmedia-hosting.imagekit.io%2Ff86d00cf5b1d4319%2FScreenshot%25202025-05-08%2520103548.png%3FExpires%3D1841288947%26Key-Pair-Id%3DK2ZIVPTIP2VGHC%26Signature%3DjamB~413VLuZTrQBHcAFgG-IAadx5k-6rWSJ~n59-eIm93MQZXuHvHmZ9IsTbdw6tQ9MiFktRP~Sy9hnjuqXDBkczzT720rfpTXqxx7Th7Ff6zLyWkqI-ZImfAp4Zrzp39comlVgc57a53vzj8-UZPJUbLFMTnXjzod6B0jpFA9Yty-bseX-Hn5-RtRrhVo4J6cLcXHaLM40zFdF~m7afo8pSRmyEoPdz6aytEdcHvo0mwVUtwPz2ibmb4IQoMTDJB69kPf7wpuxptIGrC-hrz2zllwow2QiNi2OHc0fApDiKWQTOsH4akoMuqlbm2xVNkpbm8kxvSoLFzy0rVGCng__%22%7D)
 
