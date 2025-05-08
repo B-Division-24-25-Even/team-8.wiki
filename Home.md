@@ -225,5 +225,6 @@ Duration: 15 mins
 | Material       |              | TICK           |
 
 
-
+# BILL OF MATERIAL
+![](https://ibb.co/FL2Xz4jv)
 
